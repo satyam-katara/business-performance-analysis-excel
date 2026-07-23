@@ -32,16 +32,6 @@ This project presents an interactive Excel dashboard built to analyze business p
 - Data Cleaning
 - Dashboard Design
 
-## Dashboard Preview
-
-### Dashboard
-
-![Dashboard](Images/Dashboard.png)
-
-### Dataset
-
-![Dataset](Images/Dataset.png)
-
 ## Key Insights
 
 - Identified the highest revenue-generating product lines.
